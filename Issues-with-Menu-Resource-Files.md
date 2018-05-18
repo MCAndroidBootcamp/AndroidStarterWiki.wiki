@@ -1,4 +1,4 @@
-Issues with R and menu
+### Issues with R and menu
 You should have a main.xml file in your res folder to point to. If you have that and it's still not working then it might be a problem with the R file. That has been known to cause issues. You shouldn't need to import R since it builds automatically.
 
 Chances are there is an error in your xml file. This will cause the R file to not build. Fix that issue and rebuild your project and you should be fine
