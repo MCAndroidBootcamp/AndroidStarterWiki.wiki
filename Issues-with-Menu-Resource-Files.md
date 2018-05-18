@@ -18,5 +18,8 @@ to create menu file in menu folder right click on menu folder -> new -> menu res
 
 For xml file it's the same procedure but in the dropdown menu chose 'xml' instead of 'menu'
 
-https://stackoverflow.com/questions/8117236/res-menu-and-res-xml-are-not-there
-https://stackoverflow.com/questions/17196556/how-to-fix-r-menu-main-in-java-when-first-developing-an-android-app/17196609
+* https://stackoverflow.com/questions/8117236/res-menu-and-res-xml-are-not-there
+* https://stackoverflow.com/questions/17196556/how-to-fix-r-menu-main-in-java-when-first-developing-an-android-app/17196609
+
+Example project:
+* https://gitlab.com/kotlin-samples
