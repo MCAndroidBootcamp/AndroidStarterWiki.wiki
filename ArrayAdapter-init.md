@@ -1,7 +1,7 @@
 * https://stackoverflow.com/questions/47139248/kotlin-property-must-be-initialized-or-be-abstract-even-if-there-is-an-init
 * https://medium.com/@Sudhagar/android-array-adapters-what-most-of-the-tutorials-don-t-tell-you-90f898fb54a2
 * https://stackoverflow.com/questions/36623177/kotlin-property-initialization-using-by-lazy-vs-lateinit?rq=1
-
+* https://github.com/codepath/android_guides/wiki/Using-an-ArrayAdapter-with-ListView
 
 ### Before using lateinit, you must understand what that means.
 Your variables are not initialized properly. Various ways to solve that problem:
