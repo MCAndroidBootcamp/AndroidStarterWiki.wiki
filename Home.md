@@ -15,5 +15,9 @@ Because you use R.menu.main so your program will find in the res/menu folder for
 
 If you want to find the generated file in your project, it should be under the gen directory. If your project compiles properly, the R file should get generated and placed there automatically. If this doesn't happen, this is when the Project Clean is recommended.
 
+Errors like these could happen because you have an error in the XML file main.xml
+
+Make sure you have no errors in all your resources files and that everything is correct. When there's something wrong there, all references to the res folder from your source code will fail. Also make sure not to import android.R as these are resources from the Android SDK. Just remove that import and it should refer to the resources folder in your project.
+
 https://stackoverflow.com/questions/8117236/res-menu-and-res-xml-are-not-there
 https://stackoverflow.com/questions/17196556/how-to-fix-r-menu-main-in-java-when-first-developing-an-android-app/17196609
