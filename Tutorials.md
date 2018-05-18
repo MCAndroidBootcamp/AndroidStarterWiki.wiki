@@ -1,2 +1,3 @@
-http://javasampleapproach.com/android/kotlin-sqlite-example-search-with-listview-android
+* http://javasampleapproach.com/android/kotlin-sqlite-example-search-with-listview-android
+* https://medium.com/android-school/me-kotlin-and-data-binding-part-1-143d16618076
 
