@@ -3,4 +3,7 @@
 * https://github.com/codepath/android_guides/wiki/Basic-Todo-App-Tutorial
 * https://github.com/betranthanh/android-KotlinListView
 
-
+useful links:
+* https://www.programcreek.com/java-api-examples/android.widget.ArrayAdapter
+* https://github.com/codepath/android_guides/wiki/Basic-Todo-App-Tutorial
+* https://github.com/codepath/android_guides/wiki/Using-an-ArrayAdapter-with-ListView
