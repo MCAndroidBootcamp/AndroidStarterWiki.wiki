@@ -12,6 +12,7 @@
 * https://github.com/antoniolg/Kotlin-for-Android-Developers
 
 # Resources
+* https://github.com/SimpleMobileTools
 * https://androidessence.com/android/how-to-build-a-todo-list-in-kotlin-part-1-new-project/
 * Codepath: good overview documentation: https://github.com/codepath/android_guides/wiki#getting-started
 * Android Studio Walk Through: https://www.tutorialkart.com/kotlin-android/walk-through-android-studio-ide/
