@@ -1,0 +1,1 @@
+https://www.quora.com/How-do-I-resolve-the-issue-of-laptop-getting-hanged-while-working-on-Android-Studio
