@@ -13,20 +13,22 @@ Be careful about sharing the following:
 Android artifacts that produce a signed build (will contain keystore passwords)
 In IDEA 13 and earlier dataSources.ids, datasources.xml can contain database passwords. IDEA 14 solves this problem.
 You may consider not to share the following:
+* gradle.xml file, see this discussion
+* user dictionaries folder (to avoid conflicts if other developer has the same name)
+* XML files under .idea/libraries in case they are generated from Gradle project
+* Legacy project format (.ipr/.iml/.iws files)
+* Share the project .ipr file and all the .iml module files, don't share the .iws file as it stores user specific settings
 
-gradle.xml file, see this discussion
-user dictionaries folder (to avoid conflicts if other developer has the same name)
-XML files under .idea/libraries in case they are generated from Gradle project
-Legacy project format (.ipr/.iml/.iws files)
 
-Share the project .ipr file and all the .iml module files, don't share the .iws file as it stores user specific settings
 While these instructions are for IntelliJ IDEA, they hold true 100% for Android Studio.
 
-Here is a .gitignore snippet that incorporates all of the above rules:
+## Here is a .gitignore snippet that incorporates all of the above rules:
 
-# Android Studio / IntelliJ IDEA 
+#### Android Studio / IntelliJ IDEA 
+```console 
 *.iws
 .idea/libraries
 .idea/tasks.xml
 .idea/vcs.xml
 .idea/workspace.xml
+```
